@@ -206,4 +206,5 @@ MIT
 
 ## Author
 
-Built on top of the pdf-sign project by Stephen Lee
+samarth chhetri
+sam.davv9691@gmail.com
